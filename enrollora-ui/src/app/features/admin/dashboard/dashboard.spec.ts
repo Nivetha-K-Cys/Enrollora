@@ -1,7 +1,7 @@
 import { ComponentFixture, TestBed } from '@angular/core/testing';
 import { Dashboard } from './dashboard';
 
-describe('Dashboard', () => {
+describe('AdminDashboard', () => {
   let component: Dashboard;
   let fixture: ComponentFixture<Dashboard>;
 
@@ -19,3 +19,4 @@ describe('Dashboard', () => {
     expect(component).toBeTruthy();
   });
 });
+
